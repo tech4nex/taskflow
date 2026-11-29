@@ -1,0 +1,26 @@
+# Environnement
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Dépendances
+node_modules/
+vendor/
+
+# Build
+dist/
+build/
+
+# Cache
+.cache/
